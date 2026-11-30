@@ -1,1 +1,880 @@
-{"id":"susejing-themes-bg","name":"Susejing Fondos","version":"1.0.0","apiVersion":26,"entry":"plugin.js","description":"Temas Susejing con imagen de fondo: Ninja Noche, NTE, Campo Dorado, Atardecer, Princesa y ZZZ. / Susejing themes with background pictures.","author":"Susejing","homepage":"https://github.com/Susejing","hosts":[],"categories":["themes"],"appThemes":[{"id":"ninja-night","name":{"es":"Ninja Noche","en":"Ninja Night"},"colors":{"accent":"#7DD3FC","onAccent":"#041018","background":"#060B16","surface":"#0C1528","surfaceHigh":"#152238","railPanel":"#08101C","textPrimary":"#E8F4FF","textSecondary":"#8FB4D4","focus":"#BAE6FD","onFocus":"#041018","outline":"#1E3A5F","border":"#1E4A6E"},"background":{"image":{"asset":"ninja-night","fit":"cover","dim":0.4}},"shape":{"cardRadius":14,"buttonRadius":16,"chipRadius":18,"dialogRadius":18,"heroRadius":20,"railItemRadius":14},"style":{"gloss":0.3},"layout":{"hero":"framed","rail":"floating"},"surfaces":{"button":{"fill":{"type":"gradient","colors":["#38BDF8","#0284C7"],"angle":180},"stroke":{"width":1,"color":"#7DD3FC"}},"navActive":{"fill":{"type":"solid","color":"#0A1E32"},"stroke":{"width":1.5,"gradient":{"type":"gradient","colors":["#7DD3FC","#0284C7"],"angle":135}},"glow":{"color":"#38BDF8","radius":10,"alpha":0.45}},"card":{"glow":{"color":"#0EA5E9","radius":8,"alpha":0.2}},"focus":{"stroke":{"width":2,"color":"#E0F2FE"},"glow":{"color":"#38BDF8","radius":10,"alpha":0.4}},"progress":{"fill":{"type":"gradient","colors":["#7DD3FC","#0284C7"],"angle":0}}},"assets":[{"id":"ninja-night","path":"assets/ninja-night.webp","sha256":"9b23f954b000a0db3a4f8e2c1d5e6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f","bytes":59060}],"adjustable":{"colors.accent":{"swatches":["#7DD3FC","#22D3EE","#A78BFA","#F472B6"]},"background":true,"shape.cardRadius":true,"typography.scale":true}}]}
+{
+  "id": "susejing-themes-bg",
+  "name": "Susejing Fondos",
+  "version": "1.0.0",
+  "apiVersion": 26,
+  "entry": "plugin.js",
+  "description": "Temas Susejing con imagen de fondo: Ninja Noche, NTE, Campo Dorado, Atardecer, Princesa y ZZZ. / Susejing themes with background pictures.",
+  "author": "Susejing",
+  "homepage": "https://github.com/Susejing",
+  "hosts": [],
+  "categories": [
+    "themes"
+  ],
+  "appThemes": [
+    {
+      "id": "ninja-night",
+      "name": {
+        "es": "Ninja Noche",
+        "en": "Ninja Night"
+      },
+      "colors": {
+        "accent": "#7DD3FC",
+        "onAccent": "#041018",
+        "background": "#060B16",
+        "surface": "#0C1528",
+        "surfaceHigh": "#152238",
+        "railPanel": "#08101C",
+        "textPrimary": "#E8F4FF",
+        "textSecondary": "#8FB4D4",
+        "focus": "#BAE6FD",
+        "onFocus": "#041018",
+        "outline": "#1E3A5F",
+        "border": "#1E4A6E"
+      },
+      "background": {
+        "image": {
+          "asset": "ninja-night",
+          "fit": "cover",
+          "dim": 0.4
+        }
+      },
+      "shape": {
+        "cardRadius": 14,
+        "buttonRadius": 16,
+        "chipRadius": 18,
+        "dialogRadius": 18,
+        "heroRadius": 20,
+        "railItemRadius": 14
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "surfaces": {
+        "button": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#38BDF8",
+              "#0284C7"
+            ],
+            "angle": 180
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#7DD3FC"
+          }
+        },
+        "navActive": {
+          "fill": {
+            "type": "solid",
+            "color": "#0A1E32"
+          },
+          "stroke": {
+            "width": 1.5,
+            "gradient": {
+              "type": "gradient",
+              "colors": [
+                "#7DD3FC",
+                "#0284C7"
+              ],
+              "angle": 135
+            }
+          },
+          "glow": {
+            "color": "#38BDF8",
+            "radius": 10,
+            "alpha": 0.45
+          }
+        },
+        "card": {
+          "glow": {
+            "color": "#0EA5E9",
+            "radius": 8,
+            "alpha": 0.2
+          }
+        },
+        "focus": {
+          "stroke": {
+            "width": 2,
+            "color": "#E0F2FE"
+          },
+          "glow": {
+            "color": "#38BDF8",
+            "radius": 10,
+            "alpha": 0.4
+          }
+        },
+        "progress": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#7DD3FC",
+              "#0284C7"
+            ],
+            "angle": 0
+          }
+        }
+      },
+      "assets": [
+        {
+          "id": "ninja-night",
+          "path": "assets/ninja-night.webp",
+          "sha256": "9b23f954b000a0dbe410b8d224f5aa7b2a54974695284dcf6daa92aeee301171",
+          "bytes": 59060
+        }
+      ],
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#7DD3FC",
+            "#22D3EE",
+            "#A78BFA",
+            "#F472B6"
+          ]
+        },
+        "background": true,
+        "shape.cardRadius": true,
+        "typography.scale": true
+      }
+    },
+    {
+      "id": "nte-city",
+      "name": {
+        "es": "NTE Ciudad",
+        "en": "NTE City"
+      },
+      "colors": {
+        "accent": "#A78BFA",
+        "onAccent": "#0A0614",
+        "background": "#07050E",
+        "surface": "#12101C",
+        "surfaceHigh": "#1C1830",
+        "railPanel": "#0C0A16",
+        "textPrimary": "#F0E8FF",
+        "textSecondary": "#A89BC4",
+        "focus": "#C4B5FD",
+        "onFocus": "#0A0614",
+        "outline": "#3B2F5C",
+        "border": "#4C3D6E"
+      },
+      "background": {
+        "image": {
+          "asset": "nte-city",
+          "fit": "cover",
+          "dim": 0.42
+        }
+      },
+      "shape": {
+        "cardRadius": 14,
+        "buttonRadius": 14,
+        "heroRadius": 18,
+        "railItemRadius": 14
+      },
+      "style": {
+        "gloss": 0.35
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "surfaces": {
+        "button": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#8B5CF6",
+              "#5B21B6"
+            ],
+            "angle": 180
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#C4B5FD"
+          }
+        },
+        "navActive": {
+          "fill": {
+            "type": "solid",
+            "color": "#1A1230"
+          },
+          "stroke": {
+            "width": 1.5,
+            "gradient": {
+              "type": "gradient",
+              "colors": [
+                "#C4B5FD",
+                "#7C3AED"
+              ],
+              "angle": 135
+            }
+          },
+          "glow": {
+            "color": "#8B5CF6",
+            "radius": 12,
+            "alpha": 0.5
+          }
+        },
+        "card": {
+          "glow": {
+            "color": "#7C3AED",
+            "radius": 10,
+            "alpha": 0.22
+          }
+        },
+        "focus": {
+          "stroke": {
+            "width": 2,
+            "color": "#EDE9FE"
+          },
+          "glow": {
+            "color": "#A78BFA",
+            "radius": 10,
+            "alpha": 0.45
+          }
+        },
+        "progress": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#C4B5FD",
+              "#7C3AED"
+            ],
+            "angle": 0
+          }
+        }
+      },
+      "assets": [
+        {
+          "id": "nte-city",
+          "path": "assets/nte-city.webp",
+          "sha256": "6da5019ff49bb95f917e833a6d4fb1ab0a818bbab2300d9d432f4ae08abbd02c",
+          "bytes": 410256
+        }
+      ],
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#A78BFA",
+            "#F472B6",
+            "#22D3EE",
+            "#FBBF24"
+          ]
+        },
+        "background": true,
+        "shape.cardRadius": true
+      }
+    },
+    {
+      "id": "nte-spiral",
+      "name": {
+        "es": "NTE Espiral",
+        "en": "NTE Spiral"
+      },
+      "colors": {
+        "accent": "#22D3EE",
+        "onAccent": "#041018",
+        "background": "#061018",
+        "surface": "#0C1C28",
+        "surfaceHigh": "#143040",
+        "railPanel": "#081420",
+        "textPrimary": "#E6F9FF",
+        "textSecondary": "#7DB8C8",
+        "focus": "#67E8F9",
+        "onFocus": "#041018"
+      },
+      "background": {
+        "image": {
+          "asset": "nte-spiral",
+          "fit": "cover",
+          "dim": 0.38
+        }
+      },
+      "shape": {
+        "cardRadius": 16,
+        "buttonRadius": 16,
+        "heroRadius": 20
+      },
+      "style": {
+        "gloss": 0.4
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "surfaces": {
+        "button": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#22D3EE",
+              "#0891B2"
+            ],
+            "angle": 180
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#67E8F9"
+          }
+        },
+        "navActive": {
+          "fill": {
+            "type": "solid",
+            "color": "#0A2430"
+          },
+          "glow": {
+            "color": "#22D3EE",
+            "radius": 10,
+            "alpha": 0.45
+          }
+        },
+        "card": {
+          "glow": {
+            "color": "#06B6D4",
+            "radius": 8,
+            "alpha": 0.2
+          }
+        },
+        "progress": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#67E8F9",
+              "#0891B2"
+            ],
+            "angle": 0
+          }
+        }
+      },
+      "assets": [
+        {
+          "id": "nte-spiral",
+          "path": "assets/nte-spiral.webp",
+          "sha256": "ef99a49f141e4d199bbc1909b5e33d9ac75a45a36a04eb2e6065e8a6aa128c03",
+          "bytes": 110840
+        }
+      ],
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#22D3EE",
+            "#F472B6",
+            "#A78BFA",
+            "#34D399"
+          ]
+        },
+        "background": true
+      }
+    },
+    {
+      "id": "nte-neon",
+      "name": {
+        "es": "NTE Neón",
+        "en": "NTE Neon"
+      },
+      "colors": {
+        "accent": "#F472B6",
+        "onAccent": "#1A0612",
+        "background": "#0A0610",
+        "surface": "#16101C",
+        "surfaceHigh": "#241828",
+        "railPanel": "#100A14",
+        "textPrimary": "#FFE8F4",
+        "textSecondary": "#C49BB0",
+        "focus": "#F9A8D4",
+        "onFocus": "#1A0612"
+      },
+      "background": {
+        "image": {
+          "asset": "nte-neon",
+          "fit": "cover",
+          "dim": 0.4
+        }
+      },
+      "shape": {
+        "cardRadius": 14,
+        "buttonRadius": 14,
+        "heroRadius": 18
+      },
+      "style": {
+        "gloss": 0.45
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "surfaces": {
+        "button": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#EC4899",
+              "#DB2777"
+            ],
+            "angle": 180
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#F9A8D4"
+          }
+        },
+        "navActive": {
+          "fill": {
+            "type": "solid",
+            "color": "#2A1020"
+          },
+          "glow": {
+            "color": "#EC4899",
+            "radius": 12,
+            "alpha": 0.5
+          }
+        },
+        "card": {
+          "glow": {
+            "color": "#DB2777",
+            "radius": 10,
+            "alpha": 0.25
+          }
+        },
+        "progress": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#F9A8D4",
+              "#DB2777"
+            ],
+            "angle": 0
+          }
+        }
+      },
+      "assets": [
+        {
+          "id": "nte-neon",
+          "path": "assets/nte-neon.webp",
+          "sha256": "05fce995fc709fad912b6f1cf8ed31a107ccd9f0878c45d1109ff2c4c4dd0e27",
+          "bytes": 186222
+        }
+      ],
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#F472B6",
+            "#22D3EE",
+            "#A78BFA",
+            "#FBBF24"
+          ]
+        },
+        "background": true
+      }
+    },
+    {
+      "id": "golden-field",
+      "name": {
+        "es": "Campo Dorado",
+        "en": "Golden Field"
+      },
+      "colors": {
+        "accent": "#FBBF24",
+        "onAccent": "#1A1204",
+        "background": "#0E0C06",
+        "surface": "#1A1610",
+        "surfaceHigh": "#282418",
+        "railPanel": "#12100A",
+        "textPrimary": "#FFF8E7",
+        "textSecondary": "#C4B48A",
+        "focus": "#FDE68A",
+        "onFocus": "#1A1204"
+      },
+      "background": {
+        "image": {
+          "asset": "golden-field",
+          "fit": "cover",
+          "dim": 0.4
+        }
+      },
+      "shape": {
+        "cardRadius": 16,
+        "buttonRadius": 18,
+        "heroRadius": 20
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "surfaces": {
+        "button": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#FBBF24",
+              "#D97706"
+            ],
+            "angle": 180
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#FDE68A"
+          }
+        },
+        "navActive": {
+          "fill": {
+            "type": "solid",
+            "color": "#2A2010"
+          },
+          "glow": {
+            "color": "#F59E0B",
+            "radius": 10,
+            "alpha": 0.45
+          }
+        },
+        "card": {
+          "glow": {
+            "color": "#D97706",
+            "radius": 8,
+            "alpha": 0.2
+          }
+        },
+        "progress": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#FDE68A",
+              "#D97706"
+            ],
+            "angle": 0
+          }
+        }
+      },
+      "assets": [
+        {
+          "id": "golden-field",
+          "path": "assets/golden-field.webp",
+          "sha256": "86126dcb103a939979ebaec031fe0b1a7babd134833f25476a0ef222cb2928ed",
+          "bytes": 305494
+        }
+      ],
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#FBBF24",
+            "#F472B6",
+            "#60A5FA",
+            "#A78BFA"
+          ]
+        },
+        "background": true
+      }
+    },
+    {
+      "id": "sunset-duo",
+      "name": {
+        "es": "Atardecer",
+        "en": "Sunset Duo"
+      },
+      "colors": {
+        "accent": "#FB923C",
+        "onAccent": "#1A0C04",
+        "background": "#0E0806",
+        "surface": "#1A100C",
+        "surfaceHigh": "#281810",
+        "railPanel": "#120A08",
+        "textPrimary": "#FFF0E6",
+        "textSecondary": "#C4A08A",
+        "focus": "#FDBA74",
+        "onFocus": "#1A0C04"
+      },
+      "background": {
+        "image": {
+          "asset": "sunset-duo",
+          "fit": "cover",
+          "dim": 0.38
+        }
+      },
+      "shape": {
+        "cardRadius": 16,
+        "buttonRadius": 18,
+        "heroRadius": 22
+      },
+      "style": {
+        "gloss": 0.35
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "surfaces": {
+        "button": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#FB923C",
+              "#EA580C"
+            ],
+            "angle": 180
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#FDBA74"
+          }
+        },
+        "navActive": {
+          "fill": {
+            "type": "solid",
+            "color": "#2A180C"
+          },
+          "glow": {
+            "color": "#F97316",
+            "radius": 10,
+            "alpha": 0.45
+          }
+        },
+        "card": {
+          "glow": {
+            "color": "#EA580C",
+            "radius": 8,
+            "alpha": 0.22
+          }
+        },
+        "progress": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#FDBA74",
+              "#EA580C"
+            ],
+            "angle": 0
+          }
+        }
+      },
+      "assets": [
+        {
+          "id": "sunset-duo",
+          "path": "assets/sunset-duo.webp",
+          "sha256": "318e5ea231fa5a3162db5f28fce71fe2bbe1c6ab80dbbc0653590ac27964c448",
+          "bytes": 165672
+        }
+      ],
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#FB923C",
+            "#F472B6",
+            "#FBBF24",
+            "#60A5FA"
+          ]
+        },
+        "background": true
+      }
+    },
+    {
+      "id": "princess-gold",
+      "name": {
+        "es": "Princesa Dorada",
+        "en": "Golden Princess"
+      },
+      "colors": {
+        "accent": "#38BDF8",
+        "onAccent": "#041018",
+        "background": "#0A0C10",
+        "surface": "#141820",
+        "surfaceHigh": "#1E2430",
+        "railPanel": "#0E1218",
+        "textPrimary": "#EEF6FF",
+        "textSecondary": "#9AB0C4",
+        "focus": "#7DD3FC",
+        "onFocus": "#041018"
+      },
+      "background": {
+        "image": {
+          "asset": "princess-gold",
+          "fit": "cover",
+          "dim": 0.36
+        }
+      },
+      "shape": {
+        "cardRadius": 18,
+        "buttonRadius": 20,
+        "chipRadius": 20,
+        "heroRadius": 24
+      },
+      "style": {
+        "gloss": 0.4
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "surfaces": {
+        "button": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#38BDF8",
+              "#2563EB"
+            ],
+            "angle": 180
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#7DD3FC"
+          }
+        },
+        "navActive": {
+          "fill": {
+            "type": "solid",
+            "color": "#122030"
+          },
+          "glow": {
+            "color": "#38BDF8",
+            "radius": 10,
+            "alpha": 0.4
+          }
+        },
+        "card": {
+          "glow": {
+            "color": "#FBBF24",
+            "radius": 8,
+            "alpha": 0.15
+          }
+        },
+        "progress": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#7DD3FC",
+              "#2563EB"
+            ],
+            "angle": 0
+          }
+        }
+      },
+      "assets": [
+        {
+          "id": "princess-gold",
+          "path": "assets/princess-gold.webp",
+          "sha256": "417725a4bee7ace0460325e3c359bd005c1ddd86a78c35219ff08906662865d1",
+          "bytes": 145684
+        }
+      ],
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#38BDF8",
+            "#FBBF24",
+            "#F472B6",
+            "#A78BFA"
+          ]
+        },
+        "background": true
+      }
+    },
+    {
+      "id": "zzz-crew",
+      "name": {
+        "es": "ZZZ Crew",
+        "en": "ZZZ Crew"
+      },
+      "colors": {
+        "accent": "#FACC15",
+        "onAccent": "#1A1400",
+        "background": "#080A10",
+        "surface": "#10141C",
+        "surfaceHigh": "#1A2030",
+        "railPanel": "#0A0E16",
+        "textPrimary": "#F0F4FF",
+        "textSecondary": "#98A8C0",
+        "focus": "#FDE047",
+        "onFocus": "#1A1400"
+      },
+      "background": {
+        "image": {
+          "asset": "zzz-crew",
+          "fit": "cover",
+          "dim": 0.4
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 12,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.35
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "surfaces": {
+        "button": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#FACC15",
+              "#CA8A04"
+            ],
+            "angle": 180
+          },
+          "stroke": {
+            "width": 1,
+            "color": "#FDE047"
+          }
+        },
+        "navActive": {
+          "fill": {
+            "type": "solid",
+            "color": "#1A1820"
+          },
+          "glow": {
+            "color": "#FACC15",
+            "radius": 10,
+            "alpha": 0.45
+          }
+        },
+        "card": {
+          "glow": {
+            "color": "#EAB308",
+            "radius": 8,
+            "alpha": 0.2
+          }
+        },
+        "progress": {
+          "fill": {
+            "type": "gradient",
+            "colors": [
+              "#FDE047",
+              "#CA8A04"
+            ],
+            "angle": 0
+          }
+        }
+      },
+      "assets": [
+        {
+          "id": "zzz-crew",
+          "path": "assets/zzz-crew.webp",
+          "sha256": "874af4d24ceb5e9f03ce2b7401a17b19dd9e17f5186f36dd4af10b7dd3142dae",
+          "bytes": 232928
+        }
+      ],
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#FACC15",
+            "#22D3EE",
+            "#F472B6",
+            "#A78BFA"
+          ]
+        },
+        "background": true
+      }
+    }
+  ]
+}

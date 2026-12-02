@@ -1,1 +1,511 @@
-{"id":"susejing-themes-bg","name":"Susejing Fondos","version":"1.1.6","apiVersion":26,"entry":"plugin.js","description":"Temas con fondo: Ninja, NTE (Neverness), Kin-iro Loveriche y Zenless Zone Zero. Colores y logos acordes a cada universo.","author":"Susejing","homepage":"https://github.com/Susejing/Susejing-Themes-BG","hosts":[],"categories":["themes"],"capabilities":["screen"],"screen":{"label":"Susejing Fondos","labelEn":"Susejing Fondos","icon":"palette","menuOpens":"screen","opensFrom":["menu","settings"]},"appThemes":[{"id":"ninja-night","name":{"es":"Ninja Noche","en":"Ninja Night"},"colors":{"accent":"#8EC5FF","onAccent":"#061018","background":"#050810","surface":"#0C1220","surfaceHigh":"#151E30","railPanel":"#070B14","textPrimary":"#EAF2FF","textSecondary":"#8BA3C4","focus":"#C7E2FF","onFocus":"#061018","outline":"#1A2A48","border":"#243656"},"background":{"image":{"asset":"ninja-night","fit":"top","dim":0.42}},"shape":{"cardRadius":12,"buttonRadius":14,"chipRadius":16,"dialogRadius":16,"heroRadius":18,"railItemRadius":12},"style":{"gloss":0.25},"layout":{"hero":"framed","rail":"floating"},"assets":[{"id":"ninja-night","path":"ninja-night.webp","sha256":"9b23f954b000a0dbe410b8d224f5aa7b2a54974695284dcf6daa92aeee301171","bytes":59060}],"adjustable":{"colors.accent":{"swatches":["#8EC5FF","#A78BFA","#67E8F9","#F9A8D4"]},"background":true,"shape.cardRadius":true,"typography.scale":true}}]}
+{
+  "id": "susejing-themes-bg",
+  "name": "Susejing Fondos",
+  "version": "1.2.0",
+  "apiVersion": 26,
+  "entry": "plugin.js",
+  "description": "Temas con fondo: Ninja, NTE (Neverness), Kin-iro Loveriche y Zenless Zone Zero. Colores y logos acordes a cada universo.",
+  "author": "Susejing",
+  "homepage": "https://github.com/Susejing/Susejing-Themes-BG",
+  "hosts": [],
+  "categories": [
+    "themes"
+  ],
+  "capabilities": [
+    "screen"
+  ],
+  "screen": {
+    "label": "Susejing Fondos",
+    "labelEn": "Susejing Fondos",
+    "icon": "palette",
+    "menuOpens": "screen",
+    "opensFrom": [
+      "menu",
+      "settings"
+    ]
+  },
+  "appThemes": [
+    {
+      "id": "ninja-night",
+      "name": {
+        "es": "Ninja Noche",
+        "en": "Ninja Night"
+      },
+      "colors": {
+        "accent": "#8EC5FF",
+        "onAccent": "#061018",
+        "background": "#050810",
+        "surface": "#0C1220",
+        "surfaceHigh": "#151E30",
+        "railPanel": "#070B14",
+        "textPrimary": "#EAF2FF",
+        "textSecondary": "#8BA3C4",
+        "focus": "#C7E2FF",
+        "onFocus": "#061018",
+        "outline": "#1A2A48",
+        "border": "#243656"
+      },
+      "background": {
+        "image": {
+          "asset": "ninja-night",
+          "fit": "top",
+          "dim": 0.42
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 14,
+        "chipRadius": 16,
+        "dialogRadius": 16,
+        "heroRadius": 18,
+        "railItemRadius": 12
+      },
+      "style": {
+        "gloss": 0.25
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "ninja-night",
+          "path": "ninja-night.webp",
+          "sha256": "977606318b8bdd75d8181c769841c3bd890cc4826ad1b67dc4ff8345054cc405",
+          "bytes": 109172
+        }
+      ],
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#8EC5FF",
+            "#A78BFA",
+            "#67E8F9",
+            "#F9A8D4"
+          ]
+        },
+        "background": true,
+        "shape.cardRadius": true,
+        "typography.scale": true
+      }
+    },
+    {
+      "id": "nte-city",
+      "name": {
+        "es": "NTE Ciudad",
+        "en": "NTE City"
+      },
+      "colors": {
+        "accent": "#B794F6",
+        "onAccent": "#0C0618",
+        "background": "#06040C",
+        "surface": "#100E18",
+        "surfaceHigh": "#1A1628",
+        "railPanel": "#0A0812",
+        "textPrimary": "#F3EEFF",
+        "textSecondary": "#A89BC8",
+        "focus": "#D6BCFA",
+        "onFocus": "#0C0618",
+        "outline": "#2E2550",
+        "border": "#3D3270"
+      },
+      "background": {
+        "image": {
+          "asset": "nte-city",
+          "fit": "top",
+          "dim": 0.44
+        }
+      },
+      "shape": {
+        "cardRadius": 14,
+        "buttonRadius": 14,
+        "heroRadius": 18,
+        "railItemRadius": 12
+      },
+      "style": {
+        "gloss": 0.4
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "nte-city",
+          "path": "nte-city.webp",
+          "sha256": "be977c655b28f510eda4f6fa8c8fec636b015b68772e8c8e83eb9f5a53e35a29",
+          "bytes": 337396
+        }
+      ],
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#B794F6",
+            "#F687B3",
+            "#63B3ED",
+            "#F6E05E"
+          ]
+        },
+        "background": true,
+        "shape.cardRadius": true
+      }
+    },
+    {
+      "id": "nte-spiral",
+      "name": {
+        "es": "NTE Espiral",
+        "en": "NTE Spiral"
+      },
+      "colors": {
+        "accent": "#38BDF8",
+        "onAccent": "#041018",
+        "background": "#050C14",
+        "surface": "#0A1624",
+        "surfaceHigh": "#122436",
+        "railPanel": "#071018",
+        "textPrimary": "#E8F7FF",
+        "textSecondary": "#7EB6D0",
+        "focus": "#7DD3FC",
+        "onFocus": "#041018",
+        "outline": "#1A3A55",
+        "border": "#245070"
+      },
+      "background": {
+        "image": {
+          "asset": "nte-spiral",
+          "fit": "top",
+          "dim": 0.4
+        }
+      },
+      "shape": {
+        "cardRadius": 16,
+        "buttonRadius": 16,
+        "heroRadius": 20
+      },
+      "style": {
+        "gloss": 0.45
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "nte-spiral",
+          "path": "nte-spiral.webp",
+          "sha256": "fbd92f826327eab7ce5e5044d5066c2269076dba93bfef77175f34f113283830",
+          "bytes": 173598
+        }
+      ],
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#38BDF8",
+            "#F472B6",
+            "#A78BFA",
+            "#34D399"
+          ]
+        },
+        "background": true
+      }
+    },
+    {
+      "id": "nte-neon",
+      "name": {
+        "es": "NTE Neon",
+        "en": "NTE Neon"
+      },
+      "colors": {
+        "accent": "#F472B6",
+        "onAccent": "#1A0612",
+        "background": "#0A060C",
+        "surface": "#141018",
+        "surfaceHigh": "#221820",
+        "railPanel": "#0E0A10",
+        "textPrimary": "#FFF0F7",
+        "textSecondary": "#C49BB0",
+        "focus": "#F9A8D4",
+        "onFocus": "#1A0612",
+        "outline": "#4A2038",
+        "border": "#6B2D4E"
+      },
+      "background": {
+        "image": {
+          "asset": "nte-neon",
+          "fit": "top",
+          "dim": 0.42
+        }
+      },
+      "shape": {
+        "cardRadius": 12,
+        "buttonRadius": 12,
+        "heroRadius": 16
+      },
+      "style": {
+        "gloss": 0.5
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "nte-neon",
+          "path": "nte-neon.webp",
+          "sha256": "36d48fe309cd200e7619388b52304a9a1c6a5f5c59a96c4857e2632184d418c5",
+          "bytes": 196246
+        }
+      ],
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#F472B6",
+            "#22D3EE",
+            "#A78BFA",
+            "#FBBF24"
+          ]
+        },
+        "background": true
+      }
+    },
+    {
+      "id": "golden-field",
+      "name": {
+        "es": "Campo Dorado",
+        "en": "Golden Field"
+      },
+      "colors": {
+        "accent": "#E8B84A",
+        "onAccent": "#1A1406",
+        "background": "#0C0A06",
+        "surface": "#16140E",
+        "surfaceHigh": "#242018",
+        "railPanel": "#100E08",
+        "textPrimary": "#FFF8EB",
+        "textSecondary": "#C4B090",
+        "focus": "#F5D78A",
+        "onFocus": "#1A1406",
+        "outline": "#3A3420",
+        "border": "#4A4030"
+      },
+      "background": {
+        "image": {
+          "asset": "golden-field",
+          "fit": "top",
+          "dim": 0.42
+        }
+      },
+      "shape": {
+        "cardRadius": 18,
+        "buttonRadius": 20,
+        "chipRadius": 20,
+        "heroRadius": 22
+      },
+      "style": {
+        "gloss": 0.35
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "golden-field",
+          "path": "golden-field.webp",
+          "sha256": "2119a6585bbf4ac017e9f73839ec03360e073d1426cb41fc90287f9b3d072761",
+          "bytes": 225604
+        }
+      ],
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#E8B84A",
+            "#F472B6",
+            "#60A5FA",
+            "#A78BFA"
+          ]
+        },
+        "background": true
+      }
+    },
+    {
+      "id": "sunset-duo",
+      "name": {
+        "es": "Atardecer Dorado",
+        "en": "Golden Sunset"
+      },
+      "colors": {
+        "accent": "#F0A06A",
+        "onAccent": "#1A0C06",
+        "background": "#0C0806",
+        "surface": "#18120E",
+        "surfaceHigh": "#261C16",
+        "railPanel": "#100C0A",
+        "textPrimary": "#FFF4EC",
+        "textSecondary": "#C4A890",
+        "focus": "#F8C4A0",
+        "onFocus": "#1A0C06",
+        "outline": "#3A2A20",
+        "border": "#4A3830"
+      },
+      "background": {
+        "image": {
+          "asset": "sunset-duo",
+          "fit": "top",
+          "dim": 0.4
+        }
+      },
+      "shape": {
+        "cardRadius": 18,
+        "buttonRadius": 20,
+        "heroRadius": 24
+      },
+      "style": {
+        "gloss": 0.38
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "sunset-duo",
+          "path": "sunset-duo.webp",
+          "sha256": "70ee1c786e1fcab8dcc9a7ec8ff187edc4750b3357ff1a85f83b6cb8dc2639bf",
+          "bytes": 175308
+        }
+      ],
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#F0A06A",
+            "#F472B6",
+            "#E8B84A",
+            "#60A5FA"
+          ]
+        },
+        "background": true
+      }
+    },
+    {
+      "id": "princess-gold",
+      "name": {
+        "es": "Princesa Dorada",
+        "en": "Golden Princess"
+      },
+      "colors": {
+        "accent": "#6BB3F0",
+        "onAccent": "#061018",
+        "background": "#080A10",
+        "surface": "#12161E",
+        "surfaceHigh": "#1C2230",
+        "railPanel": "#0C1016",
+        "textPrimary": "#F0F6FF",
+        "textSecondary": "#9AB0C8",
+        "focus": "#A0D0F8",
+        "onFocus": "#061018",
+        "outline": "#243040",
+        "border": "#344860"
+      },
+      "background": {
+        "image": {
+          "asset": "princess-gold",
+          "fit": "top",
+          "dim": 0.38
+        }
+      },
+      "shape": {
+        "cardRadius": 20,
+        "buttonRadius": 22,
+        "chipRadius": 22,
+        "heroRadius": 24
+      },
+      "style": {
+        "gloss": 0.42
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "princess-gold",
+          "path": "princess-gold.webp",
+          "sha256": "50d46478e672221c21100b295f890e6bb163432429c33de3ed2cad13ce30ac30",
+          "bytes": 169122
+        }
+      ],
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#6BB3F0",
+            "#E8B84A",
+            "#F472B6",
+            "#A78BFA"
+          ]
+        },
+        "background": true
+      }
+    },
+    {
+      "id": "zzz-crew",
+      "name": {
+        "es": "ZZZ Calle",
+        "en": "ZZZ Street"
+      },
+      "colors": {
+        "accent": "#F5C518",
+        "onAccent": "#141000",
+        "background": "#07080C",
+        "surface": "#10141C",
+        "surfaceHigh": "#1A2030",
+        "railPanel": "#0A0C12",
+        "textPrimary": "#F4F6FA",
+        "textSecondary": "#98A4B8",
+        "focus": "#FFE066",
+        "onFocus": "#141000",
+        "outline": "#2A3040",
+        "border": "#3A4458"
+      },
+      "background": {
+        "image": {
+          "asset": "zzz-crew",
+          "fit": "top",
+          "dim": 0.42
+        }
+      },
+      "shape": {
+        "cardRadius": 10,
+        "buttonRadius": 10,
+        "heroRadius": 14,
+        "railItemRadius": 10
+      },
+      "style": {
+        "gloss": 0.3
+      },
+      "layout": {
+        "hero": "framed",
+        "rail": "floating"
+      },
+      "assets": [
+        {
+          "id": "zzz-crew",
+          "path": "zzz-crew.webp",
+          "sha256": "b25b24fba78aa27ec8578b8677232f9565dff8a292b0f93d2412c0eb6fc917e5",
+          "bytes": 240940
+        }
+      ],
+      "adjustable": {
+        "colors.accent": {
+          "swatches": [
+            "#F5C518",
+            "#22D3EE",
+            "#F472B6",
+            "#A78BFA"
+          ]
+        },
+        "background": true
+      }
+    }
+  ]
+}

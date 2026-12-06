@@ -1,13 +1,15 @@
 {
   "id": "susejing-themes-bg",
   "name": "Susejing Fondos",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "apiVersion": 26,
   "entry": "plugin.js",
   "description": "Temas con fondo: Ninja, NTE (Neverness), Kin-iro Loveriche y Zenless Zone Zero. Colores y logos acordes a cada universo.",
   "author": "Susejing",
   "homepage": "https://github.com/Susejing/Susejing-Themes-BG",
-  "hosts": [],
+  "hosts": [
+    "raw.githubusercontent.com"
+  ],
   "categories": [
     "themes"
   ],
